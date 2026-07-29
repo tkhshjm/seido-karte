@@ -1,0 +1,10 @@
+no: "004"
+slug: "kigyogata-dc"
+title: "企業型確定拠出年金（企業型DC）"
+subtitle: "会社の掛金は損金、拠出時は非課税で老後資金を作れる年金制度"
+category: "A"
+category_name: "共済・退職金・年金系（積立型）"
+effect_type: "損金算入・拠出時非課税"
+cash_out: "あり"
+exit_tax: "あり"
+related: ["003", "002"]

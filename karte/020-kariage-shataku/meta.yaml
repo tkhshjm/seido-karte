@@ -1,0 +1,10 @@
+no: "020"
+slug: "kariage-shataku"
+title: "借上げ社宅(従業員向け)"
+subtitle: "従業員の住まいを会社契約にし、非課税の住宅支援ができる制度"
+category: "D"
+category_name: "役員・従業員への還元系"
+effect_type: "非課税枠"
+cash_out: "あり"
+exit_tax: "なし"
+related: ["019", "022"]

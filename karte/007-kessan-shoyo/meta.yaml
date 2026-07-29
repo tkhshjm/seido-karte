@@ -1,0 +1,10 @@
+no: "007"
+slug: "kessan-shoyo"
+title: "決算賞与"
+subtitle: "期末までに支給を決めた従業員賞与を、未払でも当期の経費にできる制度"
+category: "B"
+category_name: "費用の前倒し・繰延系"
+effect_type: "時期調整"
+cash_out: "あり"
+exit_tax: "なし"
+related: ["010"]

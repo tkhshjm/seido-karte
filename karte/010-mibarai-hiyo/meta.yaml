@@ -1,0 +1,10 @@
+no: "010"
+slug: "mibarai-hiyo"
+title: "未払費用・社会保険料の計上時期"
+subtitle: "期末までに確定している費用を、支払前でも当期の経費に計上する方法"
+category: "B"
+category_name: "費用の前倒し・繰延系"
+effect_type: "時期調整"
+cash_out: "なし"
+exit_tax: "なし"
+related: ["007", "006", "008"]

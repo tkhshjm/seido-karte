@@ -1,0 +1,10 @@
+no: "016"
+slug: "operating-lease"
+title: "オペレーティングリース出資(日本型オペリース)"
+subtitle: "匿名組合出資で大きな損金を前倒しし、満了時に戻る金融商品型の繰延策"
+category: "C"
+category_name: "設備投資・減価償却系"
+effect_type: "繰延"
+cash_out: "あり"
+exit_tax: "あり"
+related: ["001", "005"]

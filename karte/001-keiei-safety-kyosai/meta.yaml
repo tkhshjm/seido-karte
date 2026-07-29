@@ -1,0 +1,10 @@
+no: "001"
+slug: "keiei-safety-kyosai"
+title: "経営セーフティ共済（倒産防止共済）"
+subtitle: "取引先の倒産に備えながら、掛金を経費にできる国の共済制度"
+category: "A"
+category_name: "共済・退職金・年金系（積立型）"
+effect_type: "繰延"
+cash_out: "あり"
+exit_tax: "あり"
+related: ["002", "003"]

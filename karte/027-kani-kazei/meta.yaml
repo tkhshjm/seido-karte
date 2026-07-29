@@ -1,0 +1,10 @@
+no: "027"
+slug: "kani-kazei"
+title: "簡易課税制度の選択"
+subtitle: "仕入の消費税を「みなし仕入率」で計算できる、小規模事業者向けの簡便な方式"
+category: "F"
+category_name: "消費税・組織設計・資金調達系"
+effect_type: "方式選択"
+cash_out: "なし"
+exit_tax: "なし"
+related: ["028"]

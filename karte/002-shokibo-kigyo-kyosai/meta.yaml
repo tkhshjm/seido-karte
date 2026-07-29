@@ -1,0 +1,10 @@
+no: "002"
+slug: "shokibo-kigyo-kyosai"
+title: "小規模企業共済（法人役員向け）"
+subtitle: "経営者自身の退職金を、掛金を所得控除しながら積み立てる国の制度"
+category: "A"
+category_name: "共済・退職金・年金系（積立型）"
+effect_type: "所得控除"
+cash_out: "あり"
+exit_tax: "あり"
+related: ["001", "004"]

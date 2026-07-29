@@ -1,0 +1,10 @@
+no: "003"
+slug: "chusho-taishokukin-kyosai"
+title: "中小企業退職金共済（中退共）"
+subtitle: "従業員の退職金を、掛金を経費にしながら外部積立できる国の制度"
+category: "A"
+category_name: "共済・退職金・年金系（積立型）"
+effect_type: "損金算入"
+cash_out: "あり"
+exit_tax: "なし（従業員側では退職所得として課税）"
+related: ["004"]

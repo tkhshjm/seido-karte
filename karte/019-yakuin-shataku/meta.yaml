@@ -1,0 +1,10 @@
+no: "019"
+slug: "yakuin-shataku"
+title: "役員社宅"
+subtitle: "会社が住まいを借り上げ、役員の税・社会保険料の負担を抑える制度"
+category: "D"
+category_name: "役員・従業員への還元系"
+effect_type: "非課税枠"
+cash_out: "あり"
+exit_tax: "なし"
+related: ["020", "021"]

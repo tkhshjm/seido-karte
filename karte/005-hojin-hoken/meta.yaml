@@ -1,0 +1,10 @@
+no: "005"
+slug: "hojin-hoken"
+title: "法人保険の活用（定期保険・養老保険・医療保険）"
+subtitle: "保障を確保しながら、保険料の一部を損金にできる保険の法人契約"
+category: "A"
+category_name: "共済・退職金・年金系（積立型）"
+effect_type: "損金算入・繰延"
+cash_out: "あり"
+exit_tax: "あり"
+related: ["001", "002"]

@@ -1,0 +1,10 @@
+no: "013"
+slug: "chuko-shisan-taiyo-nensu"
+title: "中古資産の耐用年数(簡便法)"
+subtitle: "中古資産は残り使用可能期間で償却でき、費用計上を早められる制度"
+category: "C"
+category_name: "設備投資・減価償却系"
+effect_type: "時期調整"
+cash_out: "あり"
+exit_tax: "売却時"
+related: ["012", "011", "014"]

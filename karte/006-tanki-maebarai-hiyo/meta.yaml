@@ -1,0 +1,10 @@
+no: "006"
+slug: "tanki-maebarai-hiyo"
+title: "短期前払費用(家賃・保険料等の前払い)"
+subtitle: "1年以内のサービス対価を、支払った期の経費にできる制度"
+category: "B"
+category_name: "費用の前倒し・繰延系"
+effect_type: "時期調整"
+cash_out: "あり"
+exit_tax: "なし"
+related: ["001", "010"]

@@ -1,0 +1,10 @@
+no: "029"
+slug: "shihonkin-genshi"
+title: "資本金1億円以下への減資(中小企業判定)"
+subtitle: "資本金を減らして、税務上の区分を見直す組織設計"
+category: "F"
+category_name: "消費税・組織設計・資金調達系"
+effect_type: "区分変更"
+cash_out: "なし"
+exit_tax: "なし"
+related: ["008", "011", "026", "025"]

@@ -1,0 +1,10 @@
+no: "014"
+slug: "jokyaku-son"
+title: "固定資産の除却損計上"
+subtitle: "使わなくなった資産の帳簿価額を、損失として経費にする処理"
+category: "C"
+category_name: "設備投資・減価償却系"
+effect_type: "損金算入"
+cash_out: "なし"
+exit_tax: "なし"
+related: ["011", "013"]

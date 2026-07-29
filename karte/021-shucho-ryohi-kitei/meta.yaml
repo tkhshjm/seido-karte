@@ -1,0 +1,10 @@
+no: "021"
+slug: "shucho-ryohi-kitei"
+title: "出張旅費規程(日当・宿泊料・パック料金)"
+subtitle: "実費精算に加え、非課税の日当・定額宿泊料を支給できる制度"
+category: "D"
+category_name: "役員・従業員への還元系"
+effect_type: "非課税枠"
+cash_out: "あり"
+exit_tax: "なし"
+related: ["019", "022"]

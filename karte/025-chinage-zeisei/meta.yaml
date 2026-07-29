@@ -1,0 +1,10 @@
+no: "025"
+slug: "chinage-zeisei"
+title: "賃上げ促進税制(中小企業向け)"
+subtitle: "給与を増やした分の一部を、税金から直接差し引ける制度"
+category: "E"
+category_name: "税額控除・優遇税制系"
+effect_type: "税額控除"
+cash_out: "あり"
+exit_tax: "なし"
+related: ["007", "024"]

@@ -1,0 +1,10 @@
+no: "017"
+slug: "shuzenhi-kubun"
+title: "資本的支出と修繕費の区分"
+subtitle: "修理・改良の支出を「当期の経費」にできるかを分ける、実務最頻出の判定"
+category: "C"
+category_name: "設備投資・減価償却系"
+effect_type: "時期調整"
+cash_out: "あり"
+exit_tax: "なし"
+related: ["018", "014", "011"]

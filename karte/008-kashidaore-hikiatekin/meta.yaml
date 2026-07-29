@@ -1,0 +1,10 @@
+no: "008"
+slug: "kashidaore-hikiatekin"
+title: "貸倒引当金の活用(個別評価・一括評価)"
+subtitle: "回収できないおそれのある債権に備えて、損失を前倒し計上できる制度"
+category: "B"
+category_name: "費用の前倒し・繰延系"
+effect_type: "繰延"
+cash_out: "なし"
+exit_tax: "戻入あり"
+related: ["001"]

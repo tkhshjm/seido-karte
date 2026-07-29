@@ -1,0 +1,10 @@
+no: "009"
+slug: "kessanki-henko"
+title: "決算期変更による税負担調整"
+subtitle: "事業年度の区切りを変えて、大きな利益の計上時期に備える方法"
+category: "B"
+category_name: "費用の前倒し・繰延系"
+effect_type: "時期調整"
+cash_out: "なし"
+exit_tax: "なし"
+related: ["007", "001"]
