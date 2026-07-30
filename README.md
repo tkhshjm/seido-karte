@@ -38,6 +38,15 @@ Web版をローカルで生成するには：
 node scripts/build.mjs && open site/index.html
 ```
 
+PDF版（原本と同じ「表紙＋30制度×2ページ」構成のA4・61ページ）を生成するには：
+
+```sh
+node scripts/build-pdf.mjs   # PDF化にChromeを使用（CHROME_BIN で場所を指定可）
+open dist/seido-karte-hojin-v*.pdf
+```
+
+**Markdownが唯一の正本です。** WebもPDFも `karte/` から自動生成されるため、修正がマージされれば両方に反映されます。版を上げるとき（タグ `v*` を打つと）は GitHub Actions がPDFを自動生成し、[Releases](../../releases) に添付します。
+
 ## 誤りの指摘・改善提案
 
 歓迎します。[CONTRIBUTING.md](CONTRIBUTING.md) をご覧ください。
